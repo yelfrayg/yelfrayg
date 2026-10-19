@@ -86,18 +86,19 @@ h6 {
                 height: 120px;
                 border-radius: 50%;
                 overflow: hidden;
+                filter: grayscale(100%);
+                transition: filter 0.3s ease;
+                /* border: 5px solid transparent; */
 
                 img {
                     width: 100%;
                     height: 100%;
                     object-fit: cover;
-                    scale: 1.1;
-                    filter: grayscale(100%);
-                    transition: filter 0.3s ease;
                 }
 
-                &:hover img {
+                &:hover {
                     filter: grayscale(0%);
+                    /* border: 5px solid var(--color-highlight); */
                 }
             }
 
@@ -311,6 +312,64 @@ h6 {
             }
         }
     }
+
+    .tech-stack {
+        margin-top: 10vh;
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: var(--size-xs);
+
+        .heading {
+            font-size: var(--size-heading-medium);
+            font-weight: 400;
+            margin-bottom: var(--size-heading-large);
+        }
+
+        .tech-stack-table {
+            width: 70%;
+            background-color: var(--color-bg);
+            border-collapse: collapse;
+            color: var(--color-font);
+            table-layout: fixed;
+
+            th,
+            td {
+                width: 100%;
+                padding: var(--size-2xl) var(--size-xl);
+                text-align: left;
+                vertical-align: top;
+                border: 1px solid var(--color-border);
+            }
+
+            th {
+                color: var(--color-font);
+                font-size: var(--size-m);
+                font-weight: 600;
+                text-transform: uppercase;
+            }
+
+            .tech-stack-list {
+                list-style: none;
+                display: block;
+                font-size: var(--size-m);
+                color: var(--color-font);
+                line-height: 1.2;
+
+                li {
+                    padding: var(--size-s) 0;
+                    cursor: pointer;
+
+                    &:hover {
+                        color: var(--color-highlight);
+                    }
+                }
+            }
+        }
+    }
 }
 
 .full-screen {
@@ -339,12 +398,18 @@ h6 {
         justify-content: center;
         align-items: flex-start;
         flex-direction: column;
-        
+
         span {
             color: var(--color-bg);
             font-size: var(--size-m);
             margin-bottom: var(--size-l);
             font-weight: 700;
+
+            code {
+                font-family: "Courier New", Courier, monospace;
+                font-weight: 500;
+                color: var(--color-bg);
+            }
         }
 
         .img-wrapper {
@@ -358,6 +423,5 @@ h6 {
                 object-fit: cover;
             }
         }
-
     }
 }

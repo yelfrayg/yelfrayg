@@ -74,6 +74,12 @@ function toggleFullView() {
             console.log("Image clicked:", dataImgAttribute);
             fullScreenImageSrc.src = dataImgAttribute;
             fullScreenSection.classList.add("active");
+            fullScreenImageSrc.alt = `Full Screen view of ${dataImgAttribute}`;
+
+            // Wenn auf das große Bild geklickt wird, soll sich der Fullscreen-Modus nicht schließen
+            fullScreenImageSrc.addEventListener("click", (e) => {
+                e.stopPropagation();
+            });
 
             // Scrollen im Hintergrund verhindern
             document.body.style.overflow = "hidden";
