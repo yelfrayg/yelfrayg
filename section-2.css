@@ -5,6 +5,7 @@
     height: 100%;
 
     .career {
+        padding-top: var(--size-3xl);
         margin: 0 auto;
         width: 70%;
 
@@ -122,6 +123,7 @@
                             gap: var(--size-xs);
                             background-color: transparent;
                             padding-top: var(--size-s);
+                            width: 70%;
 
                             .focus-point {
                                 font-size: var(--size-l);
