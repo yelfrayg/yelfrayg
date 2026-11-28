@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap");
 
 #section-2 {
     width: 100%;
@@ -41,7 +41,7 @@
                 right: 0;
                 bottom: 0;
                 z-index: 1001;
-                width: 400px;
+                width: 20vw;
                 background: linear-gradient(
                     to left,
                     var(--color-bg),
@@ -51,7 +51,8 @@
             }
 
             .education-list {
-                margin: var(--size-3xl);
+                margin-top: var(--size-3xl);
+                margin-bottom: var(--size-3xl);
                 display: flex;
                 flex-direction: row;
                 flex-wrap: nowrap;
@@ -71,8 +72,8 @@
                     .circle {
                         z-index: 1000;
                         position: absolute;
-                        content: '';
-                        top: calc(-1* var(--size-xl) / 2);
+                        content: "";
+                        top: calc(-1 * var(--size-xl) / 2);
                         left: 0;
                         width: var(--size-xl);
                         height: var(--size-xl);
@@ -128,6 +129,153 @@
                                 background-color: transparent;
                             }
                         }
+                    }
+
+                    &:hover {
+                        cursor: pointer;
+
+                        .circle {
+                            background-color: var(--color-highlight);
+                            border: 2px solid var(--color-highlight);
+                        }
+                    }
+                }
+            }
+        }
+
+        .colleges {
+            padding-top: var(--size-3xl);
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            background-color: transparent;
+
+            .colleges-list {
+                list-style-type: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                gap: var(--size-3xl);
+                background-color: transparent;
+
+                .college-item {
+                    font-size: var(--size-l);
+                    color: var(--color-border);
+                    background-color: transparent;
+                    cursor: pointer;
+                    transition: scale 0.2s ease;
+
+                    &:hover {
+                        scale: 1.1;
+                        transition: scale 0.2s ease;
+                    }
+                }
+            }            
+        }
+
+        .career-section {
+            border-top: 1px dashed var(--color-border);
+            margin-top: 10vh;
+            padding-top: var(--size-3xl);
+            display: flex;
+            flex-direction: column;
+
+            .career-list {
+                list-style-type: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: var(--size-3xl);
+                background-color: transparent;
+
+                .career-item {
+                    display: flex;
+                    flex-direction: column;
+                    gap: var(--size-s);
+                    background-color: transparent;
+                    border-left: 3px solid transparent;
+                    transition: border-left 0.5s ease, padding-left 0.3s ease;
+                    animation-delay: 0.2s;
+
+                    .divider {
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: flex-start;
+                        align-items: flex-start;
+                        width: 100%;
+                        min-height: 10vh;
+                        gap: 10vw;
+
+                        .time {
+                            font-size: var(--size-l);
+                            color: var(--color-border);
+                            background-color: transparent;
+                        }
+
+                        .content {
+                            display: flex;
+                            flex-direction: column;
+                            gap: var(--size-s);
+                            background-color: transparent;
+
+                            .what-and-where {
+                                display: flex;
+                                flex-direction: row;
+                                gap: var(--size-s);
+                                justify-content: flex-start;
+                                align-items: flex-end;
+                                background-color: transparent;
+                                padding-bottom: var(--size-s);
+
+                                .what {
+                                    font-size: var(--size-2xl);
+                                    color: var(--font-color);
+                                    font-weight: 500;
+                                    background-color: transparent;
+                                }
+
+                                .where {
+                                    font-size: var(--size-2xl);
+                                    font-weight: 500;
+                                    text-decoration: none;
+                                    text-transform: lowercase;
+                                    color: var(--color-border);
+                                    background-color: transparent;
+
+                                    &:hover {
+                                        color: var(--color-highlight);
+                                    }
+                                }
+                            }
+
+                            .tasks {
+                                list-style: none;
+                                padding: 0;
+                                margin: 0;
+                                display: flex;
+                                flex-direction: column;
+                                gap: var(--size-xs);
+                                background-color: transparent;
+
+                                .task {
+                                    font-size: var(--size-l);
+                                    color: var(--color-font);
+                                    background-color: transparent;
+                                }
+                            }
+                        }
+                    }
+
+                    &:hover {
+                        cursor: pointer;
+                        padding-left: var(--size-m);
+                        border-left: 3px solid var(--color-highlight);
+                        transition: border-left 0.5s ease, padding-left 0.3s ease;
                     }
                 }
             }
