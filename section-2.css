@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
+
+#section-2 {
+    width: 100%;
+    height: 100%;
+
+    .career {
+        margin: 0 auto;
+        width: 70%;
+
+        .career-title {
+            padding: var(--size-3xl);
+            font-size: var(--size-heading-medium);
+            color: var(--primary-color);
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: var(--size-3xl);
+            z-index: -1;
+            background-color: transparent;
+        }
+
+        .education {
+            display: flex;
+            flex-direction: column;
+            background-color: transparent;
+            position: relative;
+
+            .timeline-scroll {
+                overflow-x: auto;
+                overflow-y: hidden;
+                scrollbar-width: none;
+
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+            }
+
+            .fade {
+                position: absolute;
+                top: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 1001;
+                width: 400px;
+                background: linear-gradient(
+                    to left,
+                    var(--color-bg),
+                    transparent
+                );
+                pointer-events: none;
+            }
+
+            .education-list {
+                margin: var(--size-3xl);
+                display: flex;
+                flex-direction: row;
+                flex-wrap: nowrap;
+                width: max-content;
+                overflow: visible;
+                border-top: 1px solid var(--color-border);
+                background-color: transparent;
+
+                .edu-item {
+                    padding-top: var(--size-3xl);
+                    display: flex;
+                    flex-direction: column;
+                    min-width: 30vw;
+
+                    position: relative;
+
+                    .circle {
+                        z-index: 1000;
+                        position: absolute;
+                        content: '';
+                        top: calc(-1* var(--size-xl) / 2);
+                        left: 0;
+                        width: var(--size-xl);
+                        height: var(--size-xl);
+                        border-radius: 50%;
+                        border: 2px solid var(--color-border);
+                        background-color: var(--color-bg);
+                    }
+
+                    .circle.active {
+                        background-color: var(--color-highlight);
+                        border: 2px solid var(--color-highlight);
+                    }
+
+                    .edu-content {
+                        background-color: transparent;
+                        display: flex;
+                        flex-direction: column;
+                        gap: var(--size-s);
+
+                        .timestamp {
+                            font-size: var(--size-l);
+                            color: var(--color-border);
+                            background-color: transparent;
+                        }
+
+                        .title {
+                            font-family: "Figtree", sans-serif;
+                            font-size: var(--size-2xl);
+                            color: var(--color-text-primary);
+                            font-weight: 400;
+                            background-color: transparent;
+                        }
+
+                        .college-name {
+                            font-size: var(--size-l);
+                            color: var(--color-border);
+                            background-color: transparent;
+                        }
+
+                        .focus-list {
+                            list-style: none;
+                            padding: 0;
+                            margin: 0;
+                            display: flex;
+                            flex-direction: column;
+                            gap: var(--size-xs);
+                            background-color: transparent;
+                            padding-top: var(--size-s);
+
+                            .focus-point {
+                                font-size: var(--size-l);
+                                color: var(--color-font);
+                                background-color: transparent;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,27 +1,36 @@
 {
-    "projects": [
+    "education": [
         {
-            "title": "OmniMize",
-            "description": "Web application that optimizes photos for web use based on their size.",
-            "year": 2024,
-            "images": ["./img/omnimize.png"],
-            "technologies": [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "Node.js",
-                "MailerSend",
-                "Sharp"
-            ],
-            "links": {
-                "repo": "https://github.com/MaximilianKellner/ep-2024-web-development"
-            }
+            "title": "Abitur",
+            "institution": "Gymnasium Cologne",
+            "year": "2022",
+            "marks": [
+                "Advanced courses in mathematics and arts."
+            ]
         },
+        {
+            "title": "B. Sc. Media Informatics",
+            "institution": "TH Cologne",
+            "year": "2022 - 2026",
+            "marks": [
+                "Specialization in software engineering and web development."
+            ]
+        },
+        {
+            "title": "M. Sc. Media Informatics",
+            "institution": "Hochschule RheinMain",
+            "year": "2026 - now",
+            "marks": [
+                "Advancing in the field of cloud computing."
+            ]
+        }
+    ],
+    "projects": [
         {
             "title": "Praxisprojekt",
             "description": "Settle, a web app that helps people understand official german government documents. Users select a confusing passage and get a plain-language explanation from a self-hosted Qwen model (Ollama, Node.js/Express, Docker) plus optional DeepL translation.",
             "year": 2025,
-            "images": ["./img/praxisprojekt-1.png"],
+            "images": ["./img/praxisprojekt-1.png", "./img/praxisprojekt-2.png", "./img/praxisprojekt-3.png"],
             "technologies": [
                 "HTML",
                 "CSS",

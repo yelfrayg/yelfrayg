@@ -1,10 +1,11 @@
 document.addEventListener("DOMContentLoaded", async function () {
     const projectContainer = document.querySelector(".projects-container");
+    const eduContainer = document.querySelector(".education-list");
     console.log("Loading projects...");
     try {
-        const req = await fetch("projects.json");
+        const req = await fetch("storage.json");
         const res = await req.json();
-        console.log("Projects loaded:", res.projects);
+        console.log("Projects loaded:", res);
         res.projects.forEach((project) => {
             const projectElement = document.createElement("div");
             projectElement.classList.add("project");
@@ -35,7 +36,7 @@ document.addEventListener("DOMContentLoaded", async function () {
                                     alt="Bild von ${project.title}"
                                 />
                             </li>
-                        `)}
+                        `).join('')}
                     </ul>
                 </div>
                 <div class="project-links">
@@ -56,6 +57,25 @@ document.addEventListener("DOMContentLoaded", async function () {
                 </div>
             `;
             projectContainer.appendChild(projectElement);
+        })
+
+        //
+        
+        res.education.forEach((edu) => {
+            const eduElement = document.createElement("li");
+            eduElement.classList.add("edu-item");
+            eduElement.innerHTML = `
+                <div class="circle"></div>
+                <div class="edu-content">
+                    <time class="timestamp">${edu.year}</time>
+                    <h4 class="title">${edu.title}</h4>
+                    <span class="college-name">${edu.institution}</span>
+                    <ul class="focus-list">
+                        ${edu.marks.map(mark => `<li class="focus-point">${mark}</li>`).join('')}
+                    </ul>
+                </div>
+            `;
+            eduContainer.appendChild(eduElement);
         })
         toggleFullView();
     } catch (error) {
