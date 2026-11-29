@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap");
+
+#section-1 {
+    height: 100%;
+    width: 100%;
+
+    .welcome-message-wrapper {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .welcome-message {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            color: var(--color-font);
+            gap: var(--size-l);
+
+            .img-wrapper {
+                width: 120px;
+                height: 120px;
+                border-radius: 50%;
+                overflow: hidden;
+                filter: grayscale(100%);
+                transition: filter 0.3s ease;
+                /* border: 5px solid transparent; */
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+
+                &:hover {
+                    filter: grayscale(0%);
+                    /* border: 5px solid var(--color-highlight); */
+                }
+            }
+
+            .welcome-heading {
+                font-size: var(--size-heading-large);
+                font-weight: 400;
+            }
+
+            .welcome-text {
+                font-size: var(--size-xl);
+                max-width: 60vw;
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    #section-1 {
+        min-height: 100svh;
+        padding: var(--size-xl);
+
+        .chapter-number {
+            position: relative;
+            top: auto;
+            left: auto;
+            display: block;
+            margin-bottom: var(--size-3xl);
+            font-size: var(--size-m);
+        }
+
+        .welcome-message-wrapper {
+            min-height: calc(100svh - 120px);
+            align-items: flex-start;
+            padding-top: 10vh;
+
+            .welcome-message {
+                width: 100%;
+                gap: var(--size-l);
+
+                .img-wrapper {
+                    width: 96px;
+                    height: 96px;
+                }
+
+                .welcome-heading {
+                    max-width: 100%;
+                    font-size: clamp(36px, 10vw, 44px);
+                    line-height: 1.08;
+                }
+
+                .welcome-text {
+                    max-width: 100%;
+                    font-size: var(--size-l);
+                    line-height: 1.55;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 420px) {
+    #section-1 {
+        padding-inline: var(--size-m);
+
+        .welcome-message-wrapper {
+            padding-top: 6vh;
+        }
+
+        .welcome-message {
+            gap: var(--size-m);
+
+            .img-wrapper {
+                width: 88px;
+                height: 88px;
+            }
+
+            .welcome-heading {
+                font-size: 34px;
+            }
+
+            .welcome-text {
+                font-size: 18px;
+            }
+        }
+    }
+}
