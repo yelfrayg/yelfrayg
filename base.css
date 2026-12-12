@@ -85,21 +85,7 @@ h6 {
 }
 
 
-#section-4 {
-    padding-top: 5vh;
-    height: 30%;
-    width: 100%;
-    background-color: var(--color-font);
 
-    .chapter-number {
-        z-index: 10;
-        position: sticky;
-        top: var(--size-3xl);
-        left: var(--size-xl);
-        font-size: var(--size-l);
-        color: var(--color-bg);
-    }
-}
 
 .full-screen {
     position: fixed;
