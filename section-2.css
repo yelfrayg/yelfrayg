@@ -7,12 +7,12 @@
     .career {
         padding-top: var(--size-3xl);
         margin: 0 auto;
-        width: 70%;
+        width: 75%;
 
         .career-title {
             padding: var(--size-3xl);
             font-size: var(--size-heading-medium);
-            color: var(--primary-color);
+            color: var(--color-font);
             font-weight: 400;
             text-align: center;
             margin-bottom: var(--size-3xl);
@@ -52,6 +52,8 @@
             }
 
             .education-list {
+                display: flex;
+                gap: var(--size-3xl);
                 margin-top: var(--size-3xl);
                 margin-bottom: var(--size-3xl);
                 display: flex;
@@ -95,15 +97,15 @@
                         gap: var(--size-s);
 
                         .timestamp {
-                            font-size: var(--size-l);
+                            font-size: var(--size-m);
                             color: var(--color-border);
                             background-color: transparent;
                         }
 
                         .title {
                             font-family: "Figtree", sans-serif;
-                            font-size: var(--size-2xl);
-                            color: var(--color-text-primary);
+                            font-size: var(--size-xl);
+                            color: var(--color-font);
                             font-weight: 400;
                             background-color: transparent;
                         }
@@ -122,12 +124,10 @@
                             flex-direction: column;
                             gap: var(--size-xs);
                             background-color: transparent;
-                            padding-top: var(--size-s);
-                            width: 70%;
 
                             .focus-point {
                                 font-size: var(--size-l);
-                                color: var(--color-font);
+                                color: var(--color-border);
                                 background-color: transparent;
                             }
                         }
@@ -185,6 +185,7 @@
             padding-top: var(--size-3xl);
             display: flex;
             flex-direction: column;
+            margin-bottom: var(--size-3xl);
 
             .career-list {
                 list-style-type: none;
@@ -276,8 +277,136 @@
                     &:hover {
                         cursor: pointer;
                         padding-left: var(--size-m);
-                        border-left: 3px solid var(--color-highlight);
                         transition: border-left 0.5s ease, padding-left 0.3s ease;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    #section-2 {
+        .career {
+            width: 100%;
+
+            .career-title {
+                font-size: var(--size-heading-small);
+                padding: var(--size-l);
+            }
+
+            .education {
+                padding-bottom: var(--size-3xl);
+
+                .education-list {
+                    margin: 0 auto;
+                    width: 85%;
+                    border: none;
+                    border-left: 1px solid var(--color-border);
+                    flex-direction: column;
+                    gap: var(--size-3xl);
+
+                    .edu-item {
+                        padding-top: 0;
+                        margin-top: 0;
+                        padding-left: 20px;
+                        min-width: 60vw;
+
+                        .circle {
+                            top: 0;
+                            left: calc(-1 * var(--size-xl) / 2);
+                        }
+                    }
+                }
+            }
+
+            .colleges {
+                padding: var(--size-l) 0 var(--size-3xl);
+                display: none
+                /* .colleges-list {
+                    width: 100%;
+                    flex-direction: row;
+                    justify-content: center;
+                    gap: var(--size-xl);
+
+                    .college-item {
+                        font-size: var(--size-m);
+
+                        a,
+                        img {
+                            display: block;
+                            max-width: 120px;
+                            max-height: 56px;
+                            width: auto;
+                            height: auto;
+                        }
+                    }
+                } */
+            }
+
+            .career-section {
+                width: 85%;
+                margin: 0 auto;
+                margin-top: var(--size-xl);
+                padding-top: var(--size-xl);
+                margin-bottom: 0;
+
+                .career-list {
+                    gap: var(--size-l);
+
+                    .career-item {
+                        padding: var(--size-m);
+
+                        &:hover {
+                            padding-left: var(--size-m);
+                        }
+
+                        .divider {
+                            flex-direction: column;
+                            gap: var(--size-m);
+                            min-height: 0;
+
+                            .time {
+                                font-size: var(--size-m);
+                            }
+
+                            .content {
+                                width: 100%;
+                                gap: var(--size-s);
+
+                                .what-and-where {
+                                    font-family: "Figtree", sans-serif;
+                                    flex-direction: row;
+                                    gap: var(--size-xs);
+                                    justify-content: flex-start;
+                                    align-items: center;
+                                    padding-bottom: var(--size-xs);
+
+                                    .what {
+                                        font-family: "Figtree", sans-serif;
+                                        font-size: var(--size-xl);
+                                        color: var(--color-font);
+                                        font-weight: 400;
+                                        line-height: 1.2;
+                                    }
+
+                                    .where {
+                                        font-size: var(--size-l);
+                                        line-height: 1.2;
+                                    }
+                                }
+
+                                .tasks {
+                                    gap: var(--size-xs);
+                                    padding-right: var(--size-xs);
+
+                                    .task {
+                                        font-size: var(--size-m);
+                                        line-height: 1.5;
+                                    }
+                                }
+                            }
+                        }
                     }
                 }
             }

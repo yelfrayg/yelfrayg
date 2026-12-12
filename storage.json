@@ -67,6 +67,16 @@
             }
         },
         {
+            "title": "seatify",
+            "description": "seatify is a flight seat-booking backend built with Node.js, Express, TypeScript, and PostgreSQL (using Prisma 8.0) designed for safe concurrent seat reservations and reliable request handling. It uses version-based optimistic locking, idempotency keys, database constraints, and basic user authentication to prevent double bookings and duplicate processing.",
+            "year": 2026,
+            "images": ["./img/seatify-1.png", "./img/seatify-2.png", "./img/seatify-3.png"],
+            "technologies": ["Node.js", "Prisma 8.0", "Idempotency", "Postgres", "Docker"],
+            "links": {
+                "repo": "https://github.com/yelfrayg/seatify"
+            }
+        },
+        {
             "title": "bits.",
             "description": "'bits.' is an auction website built using PHP and Laravel. Designed to provide a seamless and secure platform for users to buy and sell items through online auctions.",
             "year": 2026,

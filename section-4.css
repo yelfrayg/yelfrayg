@@ -1,0 +1,129 @@
+#section-4 {
+    padding-top: 5vh;
+    height: 30%;
+    width: 100%;
+    background-color: var(--color-bg);
+    color: var(--color-font);
+
+    .chapter-number {
+        z-index: 10;
+        position: sticky;
+        top: var(--size-3xl);
+        left: var(--size-xl);
+        font-size: var(--size-l);
+        font-weight: 400;
+        color: var(--color-font);
+    }
+
+    .content {
+        margin: 0 auto;
+        width: 70vw;
+        height: 70vh;
+        display: flex;
+        flex-direction: column;
+        align-items: space-between;
+        justify-content: space-between;
+        gap: var(--size-3xl);
+        padding-top: var(--size-3xl);
+
+        .heading {
+            width: 100%;
+            text-align: flex-start;
+            color: var(--color-font);
+            font-weight: 550;
+            font-size: var(--size-heading-medium);
+            line-height: 1.5;
+        }
+
+        .link-list {
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--size-l);
+
+            .link-item {
+                height: 100%;
+                aspect-ratio: 16 / 9;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background: var(--color-bg);
+                border: 1px solid var(--color-font);
+                padding: var(--size-3xl);
+                flex-direction: column;
+                justify-content: space-between;
+
+                a {
+                    height: 100%;
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    align-items: flex-start;
+                    color: var(--color-font);
+                    font-size: var(--size-m);
+                    text-decoration: none;
+                    align-items: flex-start;
+
+                    svg {
+                        align-self: flex-end;
+                        height: var(--size-heading-large);
+                        fill: var(--color-font);
+                        transform: rotate(45deg);
+                        translate: 0 0;
+                        transition: translate 0.3s ease, fill 0.3s ease;
+                    }
+
+                    .text-content {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        align-items: flex-start;
+                        gap: var(--size-m);
+                        
+                        .header {
+                            font-size: var(--size-3xl);
+                            font-weight: 550;
+                        }
+
+                        span {
+                            font-size: var(--size-l);
+                            color: var(--color-font);
+                        }
+                    }
+                }
+
+                &:hover {
+                    border-color: var(--color-highlight);
+                    background: var(--color-highlight);
+
+                    a {
+                        color: var(--color-bg);
+
+                        svg {
+                            fill: var(--color-bg);
+                            translate: var(--size-m) calc(-1* var(--size-m));
+                            transition: translate 0.3s ease, fill 0.3s ease;
+                        }
+
+                        .text-content {
+                            .header {
+                                color: var(--color-bg);
+                            }
+
+                            span {
+                                color: var(--color-bg);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .link-list > .link-item:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+            aspect-ratio: 32 / 9;
+        }
+    }
+}
