@@ -75,16 +75,6 @@
             "links": {
                 "repo": "https://github.com/yelfrayg/seatify"
             }
-        },
-        {
-            "title": "bits.",
-            "description": "'bits.' is an auction website built using PHP and Laravel. Designed to provide a seamless and secure platform for users to buy and sell items through online auctions.",
-            "year": 2026,
-            "images": ["./img/bits-1.png", "./img/bits-2.png"],
-            "technologies": ["PHP", "Blade", "Laravel", "Postgres", "JavaScript"],
-            "links": {
-                "repo": "https://github.com/yelfrayg/auction-house"
-            }
         }
     ]
 }
